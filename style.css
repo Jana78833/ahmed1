@@ -1,0 +1,71 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    background-color: #fbf7f0;
+}
+
+.content {
+    width: 500px;
+    height: 700px;
+    border-radius: 20px;
+  
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+
+    background-image: url("photo_2026-08-12_03-38-06f.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+}
+
+.content p,
+.content h1,
+.content button {
+    margin: 10px 0;
+}
+
+.p-1, 
+.p-2{
+    color: rgb(93, 93, 93);
+}
+
+.content h1 {
+    font-size: 32px;
+   
+}
+#ahmed{
+    color: #325E6A ;
+    font-size: 44px;
+    font-family: "Edu VIC WA NT Hand", cursive;
+}
+.content .btn{
+    padding: 8px 22px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: #497a88;
+    color: rgb(219, 215, 215);
+
+}
+.content a{
+    text-decoration: none;
+}
+
+
+

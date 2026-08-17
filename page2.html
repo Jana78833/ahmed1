@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="page.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+     <h1>quick quiz for Ahmody</h1>
+     <p>!!!جاوب صح عشان تعرف تعدي</p>
+    </div>
+
+  <form>
+
+    <!-- Question 1 -->
+    <div class="question">
+        <h2>بتحب إيه أكتر؟</h2>
+
+        <div class="answer">
+            <input type="radio" name="Q1" id="a11" value="كرستيانو">
+            <label for="a11">كرستيانو</label>
+        </div>
+
+        <div class="answer">
+            <input type="radio" name="Q1" id="a21" value="الساعات">
+            <label for="a21">الساعات</label>
+        </div>
+
+        <div class="answer">
+            <input type="radio" name="Q1" id="a31" value="أنا">
+            <label for="a31">أنا</label>
+        </div>
+    </div>
+
+
+    <!-- Question 2 -->
+    <div class="question">
+        <h2>لو جيت وقلتلك في يوم مش قادرة أطبخ</h2>
+
+        <div class="answer">
+            <input type="radio" name="Q2" id="a12"
+                   value="أنا جعان اعمليلي أي حاجة">
+            <label for="a12">أنا جعان اعمليلي أي حاجة </label>
+        </div>
+
+        <div class="answer">
+            <input type="radio" name="Q2" id="a22"
+                   value="ارتاحي وأنا هجيب لنا أكل من برا">
+            <label for="a22">
+                هتقولي ارتاحي وأنا هجيب لنا أكل من برا جاهز، متتعبيش نفسك 
+            </label>
+        </div>
+
+        <div class="answer">
+            <input type="radio" name="Q2" id="a32"
+                   value="هتاكل برا وتسيبني">
+            <label for="a32">هتاكل برا وتسيبني </label>
+        </div>
+    </div>
+
+
+    <!-- Question 3 -->
+    <div class="question">
+        <h2>لو لقيتني لابسة ساعتك الغالية من غير ما أقولك</h2>
+
+        <div class="answer">
+            <input type="radio" name="Q3" id="a13"
+                   value="خليها معاكي عادي">
+            <label for="a13">هتقولّي خليها معاكي عادي</label>
+        </div>
+
+        <div class="answer">
+            <input type="radio" name="Q3" id="a23"
+                   value="هتاخدها وتخبيها مني">
+            <label for="a23">هتاخدها وتخبيها مني </label>
+        </div>
+
+        <div class="answer">
+            <input type="radio" name="Q3" id="a33"
+                   value="هتاخدها مني">
+            <label for="a33">هتاخدها مني وتقولّي هاتي ساعتي </label>
+        </div> 
+    </div>
+      <button type="button" class="btn" onclick="checkAnswers()">
+    celebrate
+</button>
+</form>
+      <!-- Wrong Answer Popup -->
+<div class="popup" id="wrongPopup">
+
+    <div class="popup-box">
+
+        <div class="emoji">😤</div>
+
+        <h2>طب مفيش عيد ميلاد</h2>
+
+        <p>الإجابات غلططط</p>
+
+        <button type="button" onclick="closePopup()">
+            حاول تاني
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Empty Answer Popup -->
+<div class="popup" id="emptyPopup">
+
+    <div class="popup-box">
+
+        <div class="emoji">😑</div>
+
+        <h2>جاوب متهربش </h2>
+
+        <button type="button" onclick="closeEmptyPopup()">
+            حاضر
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+</body>
+<script src="page2.js"></script>
+</html>
